@@ -16,7 +16,7 @@ The project started as an automated curtain system where a Raspberry Pi controls
 
 ## System Overview:
 
-!\[Final build on window](Diagrams/Final\_Build.jpg)
+![Final build on window](Diagrams/Final_Build.jpg)
 
 > The finished device on my window
 
@@ -94,22 +94,22 @@ Each of my findings was fixed/mitigated and then they were verified to confirm t
 │   ├── app.py
 │   ├── curtain.py
 │   ├── motor.py
-│   ├── sunset\\\_api.py
-│   └── config\\\_reader.py
+│   ├── sunset_api.py
+│   └── config_reader.py
 ├── Diagrams/
 │   ├── Diagram of Electrical Wiring.jpg
 │   ├── Diagram of Mechanical Drive Assembly.jpg
 │   └── Diagram of System Overview Pre-Implementation.jpg
 │   └── DFD.jpg
-│   └── MITIGATIONS\\\_TABLE.jpeg
-│   └── RISK\\\_MATRIX.jpeg
-│   └── RISK\\\_TABLE.jpeg
-│   └── STRIDE\\\_Table.jpeg
-│   └── Final\\\_Build.jpg
+│   └── MITIGATIONS_TABLE.jpeg
+│   └── RISK_MATRIX.jpeg
+│   └── RISK_TABLE.jpeg
+│   └── STRIDE_Table.jpeg
+│   └── Final_Build.jpg
 ├── Docs/
-│   ├── Threat\\\_Model.md
-│   ├── Gap\\\_Analysis.md
-│   └── Requirement\\\_Specification.md
+│   ├── Threat_Model.md
+│   ├── Gap_Analysis.md
+│   └── Requirements_Specification.md
 └── README.md
 ```
 
