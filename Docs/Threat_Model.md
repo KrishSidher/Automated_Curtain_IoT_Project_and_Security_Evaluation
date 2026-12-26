@@ -37,7 +37,7 @@ We will be using the OWASP Threat Modelling approach, this will allow us to iden
 Below is a DFD diagram which breaks down the system into its components, the flow of data and the trust boundaries. This allows us to analyse each element of the diagram using STRIDE.
 
 ### Figure 1: Data Flow Diagram
-<img width="1351" height="1081" alt="DFD FINAL" src="https://github.com/user-attachments/assets/0466a3e0-ce7e-4f11-aaa6-0ae63d479264" />
+![Data flow diagram](../Diagrams/DFD.jpg)
 
 ### Components:
 - Client's device (controller) -> This will be the client's device on which they can send commands to the Raspberry-Pi over the local network.
@@ -61,7 +61,7 @@ Below is a DFD diagram which breaks down the system into its components, the flo
 ## Threat Identification (STRIDE):
 ### Figure 2: STRIDE Table
 
-<img width="820" height="5888" alt="STRIDE FINAL FINAL;" src="https://github.com/user-attachments/assets/fdc70191-1e92-4706-875e-09505dee2dc2" />
+![STRIDE table](../Diagrams/STRIDE_Table.jpeg)
 
 NOTE: After reviewing the STRIDE table above i've noticed the majority of security concerns arise from the same things, such as: no authentication, no/weak encryption, the absence of logging, no input validation and no rate-limiting. Addressing these issues will mitigate the majority of threats towards this system.
 
@@ -70,11 +70,11 @@ Each risk is rated by the likelihood of it happening and the impact it would hav
 
 ### Figure 3: Risk Matrix
 
-<img width="1143" height="365" alt="RISK MATRIX DONE" src="https://github.com/user-attachments/assets/afbdae88-6138-4697-b250-98518d7b5f98" />
+![Risk matrix](../Diagrams/RISK_MATRIX.jpeg)
 
 ### Figure 4: Risk Ratings
 
-<img width="1133" height="5678" alt="RISK TABLE DONE" src="https://github.com/user-attachments/assets/10c5af3b-e548-4420-9c72-d649a3fd3295" />
+![Risk ratings](../Diagrams/RISK_TABLE.jpeg)
 
 I've found the highest risks are: Spoofing and Information Disclosure at both the curtain control application and on the data flow between the application and the client's device. The majority of issues stem from: a lack in authentication and a lack in encryption of data in-transit. Therefore, we must put more resources towards mitigating these issues.
 
@@ -82,7 +82,7 @@ I've found the highest risks are: Spoofing and Information Disclosure at both th
 
 ### Figure 5: Mitigations Table
 
-<img width="820" height="3498" alt="MITIGATIONS TABLE FINAL" src="https://github.com/user-attachments/assets/b0e79507-7c60-4b5d-878c-58e9d5e68a5d" />
+![Mitigations table](../Diagrams/MITIGATIONS_TABLE.jpeg)
 
 A couple mitigations cover a wide range of threats here: TLS Encryption for tampering and information disclosure over data channels, authentication for spoofing, logging for repudiation. This reflects the pattern we saw during the risk rating process.
 
